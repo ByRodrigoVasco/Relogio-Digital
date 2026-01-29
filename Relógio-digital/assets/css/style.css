@@ -5,8 +5,8 @@
     font-family: 'Exo', sans-serif;
 }
 
-body{
-    height: 100vh;
+body {
+    min-height: 100vh;
     background: linear-gradient(120deg, #23275fda, #201f31d8);
     display: flex;
     flex-direction: column;
