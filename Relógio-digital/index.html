@@ -29,20 +29,20 @@
         </div>
 
         <div class="button-container">
-            <button id="habilitar" type="button" class="btn btn-primary" aria-label="Abrir configurações de alarme">Habilitar Alarme</button>
-            <button id="parar" type="button" class="btn btn-stop" aria-label="Parar alarme">Parar</button>
+            <button id="habilitar" type="button" class="btn btn-primary" aria-label="Abrir configurações de alarme">[ HABILITAR ALARME ]</button>
+            <button id="parar" type="button" class="btn btn-stop" aria-label="Parar alarme">[ PARAR ]</button>
         </div>
     </main>
     
     <dialog id="editarAlarme" class="alarm-modal">
         <div class="modal-header">
-            <h1>Configurar Alarme</h1>
+            <h1>> ALARME</h1>
             <button id="fechar" type="button" class="btn-close" aria-label="Fechar modal">×</button>
         </div>
         
         <div class="modal-content">
             <div class="form-group">
-                <label for="hour_input">Horário</label>
+                <label for="hour_input">Hora:</label>
                 <div class="time-inputs">
                     <input type="number" id="hour_input" placeholder="00" min="0" max="23" aria-label="Hora do alarme">
                     <span class="time-separator">:</span>
@@ -51,12 +51,12 @@
             </div>
 
             <div class="form-group">
-                <label for="alarm_title">Nome do Alarme</label>
-                <input type="text" id="alarm_title" placeholder="Digite um nome para o alarme" aria-label="Nome do alarme">
+                <label for="alarm_title">Nome:</label>
+                <input type="text" id="alarm_title" placeholder="> Digite um nome" aria-label="Nome do alarme">
             </div>
 
             <div class="form-group">
-                <label for="volume">Volume</label>
+                <label for="volume">🔊 Volume:</label>
                 <div class="volume-control">
                     <input id="volume" type="range" min="0" max="1" step="0.1" value="0.5" aria-label="Controle de volume">
                     <span id="volume_value" class="volume-value">50%</span>
@@ -65,13 +65,13 @@
 
             <div class="form-group checkbox-group">
                 <input type="checkbox" id="repeat_sound">
-                <label for="repeat_sound">Repetir som</label>
+                <label for="repeat_sound">Repetir Alarme</label>
             </div>
         </div>
 
         <div class="modal-footer">
-            <button id="cancelar" type="button" class="btn btn-secondary">Cancelar</button>
-            <button id="start" type="button" class="btn btn-primary">Iniciar Alarme</button>
+            <button id="cancelar" type="button" class="btn btn-secondary">[ Cancelar ]</button>
+            <button id="start" type="button" class="btn btn-primary">[ Iniciar ]</button>
         </div>
     </dialog>
     <div id="overlay" class="modal-overlay"></div>
